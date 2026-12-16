@@ -1,0 +1,8 @@
+/build/
+/dist/
+/autodl.exe
+*.test
+.env*
+accounts.dat*
+config.json
+*.log
